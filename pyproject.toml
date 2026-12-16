@@ -1,0 +1,30 @@
+[project]
+name = "cellular-energy-research"
+version = "0.1.0"
+description = "Reproducible cellular base-station sleep scheduling research prototype"
+requires-python = ">=3.12"
+dependencies = ["numpy>=1.26,<3", "gymnasium>=1.0,<2", "stable-baselines3>=2.4,<3", "torch>=2.2", "matplotlib>=3.8", "PyYAML>=6", "networkx>=3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+cellular-energy = "cellular_energy.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cellular_energy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

@@ -1,0 +1,39 @@
+{
+  "threshold_sleep": 0.6,
+  "threshold_wake": 0.8,
+  "allocator_audit": {
+    "samples": 300,
+    "positive_gap_samples": 0,
+    "max_gap_mbps": 1.7053025658242404e-13,
+    "mean_gap_mbps": 1.9184653865522706e-14
+  },
+  "uncertainty": "episode-level paired bootstrap percentile intervals; descriptive, synthetic traces",
+  "test_seeds": [
+    5100,
+    5101,
+    5102,
+    5103,
+    5104,
+    5105,
+    5106,
+    5107,
+    5108,
+    5109,
+    5110,
+    5111,
+    5112,
+    5113,
+    5114,
+    5115
+  ],
+  "validation_seeds": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107
+  ]
+}

@@ -1,0 +1,15 @@
+# These seeds are disjoint from one another and from the smoke study.
+validation_seeds: [4100, 4101, 4102, 4103, 4104, 4105, 4106, 4107]
+test_seeds: [5100, 5101, 5102, 5103, 5104, 5105, 5106, 5107, 5108, 5109, 5110, 5111, 5112, 5113, 5114, 5115]
+# Relative increase in traffic within one randomly selected region for one hour.
+scenarios:
+  normal: 0.0
+  surge_25: 0.25
+  surge_100: 1.0
+  surge_200: 2.0
+validation_scenarios: [normal, surge_100]
+threshold_candidates: [[0.2, 0.6], [0.3, 0.6], [0.4, 0.8], [0.6, 0.8]]
+bootstrap_seed: 713
+bootstrap_samples: 5000
+oracle_seed: 901
+oracle_samples: 300

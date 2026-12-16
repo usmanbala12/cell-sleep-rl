@@ -1,0 +1,19 @@
+{
+  "threshold_sleep": 0.6,
+  "threshold_wake": 0.8,
+  "training_steps": 2048,
+  "training_seconds": 5.565924326976528,
+  "training_seed": 42,
+  "training_trace_seed_start": 1000,
+  "validation_seeds": [
+    2001,
+    2002,
+    2003
+  ],
+  "test_seeds": [
+    3001,
+    3002,
+    3003
+  ],
+  "model_parameters": 46622
+}
